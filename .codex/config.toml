@@ -1,0 +1,12 @@
+[shell_environment_policy]
+inherit = "all"
+ignore_default_excludes = true
+include_only = [
+  "PATH",
+  "HOME",
+  "USER",
+  "SHELL",
+  "LANG",
+  "LC_*",
+  "XSERVER_API_KEY"
+]
